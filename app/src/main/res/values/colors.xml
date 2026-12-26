@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="islamic_green">#1B5E20</color>
+    <color name="islamic_green_light">#2E7D32</color>
+    <color name="islamic_green_dark">#0D3B13</color>
+    <color name="gold_accent">#C7A94E</color>
+    <color name="gold_light">#E8D48B</color>
+    <color name="cream_white">#F8F5EC</color>
+    <color name="parchment">#FAF8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="splash_bg">#1B5E20</color>
+</resources>

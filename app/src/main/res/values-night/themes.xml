@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NahwuMastery" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/islamic_green_dark</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+
+    <style name="Theme.NahwuMastery.Splash" parent="Theme.NahwuMastery">
+        <item name="android:windowBackground">@color/islamic_green_dark</item>
+    </style>
+</resources>

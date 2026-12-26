@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nahwu Mastery</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_materi">Materi</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profil</string>
+    <string name="level_pemula">Pemula</string>
+    <string name="level_menengah">Menengah</string>
+    <string name="level_lanjutan">Lanjutan</string>
+    <string name="level_mahir">Mahir</string>
+    <string name="mulai_belajar">Mulai Belajar</string>
+    <string name="lanjutkan">Lanjutkan</string>
+    <string name="selesai">Selesai</string>
+    <string name="benar">Benar!</string>
+    <string name="salah">Salah!</string>
+    <string name="quiz_title">Quiz Nahwu</string>
+    <string name="bookmark_added">Bookmark ditambahkan</string>
+    <string name="bookmark_removed">Bookmark dihapus</string>
+    <string name="search_hint">Cari materi...</string>
+    <string name="dark_mode">Mode Malam</string>
+    <string name="splash_tagline">Kuasai Nahwu dari Dasar hingga Mahir</string>
+</resources>

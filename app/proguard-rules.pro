@@ -1,0 +1,2 @@
+-keepattributes *Annotation*
+-keep class com.nahwumastery.app.data.database.entity.** { *; }
